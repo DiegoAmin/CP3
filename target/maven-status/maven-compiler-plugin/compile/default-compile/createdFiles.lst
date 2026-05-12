@@ -1,0 +1,5 @@
+lexer\Automata.class
+parser\Parser.class
+lexer\Lexer.class
+lexer\Token.class
+parser\Main.class
